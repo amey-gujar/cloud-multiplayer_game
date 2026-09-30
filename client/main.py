@@ -1,4 +1,5 @@
 
+import os
 import pygame
 import sys
 import random
@@ -44,7 +45,8 @@ camera = Camera(
 
 game_map = GameMap()
 local_id = f"player_{random.randint(1000, 9999)}"
-start_network_thread("wss://cloud-multiplayer-game.onrender.com", local_id, "TestUser")
+server_url = os.environ.get("GAME_SERVER_URL", "ws://localhost:8765")
+start_network_thread(server_url, local_id, "TestUser")
 
 players_dict = {}
 server_pellets = []
