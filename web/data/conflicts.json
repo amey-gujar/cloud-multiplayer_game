@@ -1,0 +1,89 @@
+{
+  "catalogNote": "Illustrative starter entries for interface development; replace with source-reviewed records before presenting as a current conflict registry.",
+  "conflicts": [
+    {
+      "id": "eastern-europe",
+      "name": "Eastern Europe Front",
+      "region": "Eastern Europe",
+      "lat": 48.38,
+      "lng": 31.17,
+      "keywords": ["Ukraine", "Ukrainian", "Russia", "Russian", "Kyiv", "Moscow"],
+      "sideA": { "primary": null, "backers": [] },
+      "sideB": { "primary": null, "backers": [] },
+      "background": null,
+      "currentStatus": null,
+      "recordStatus": "needs_review",
+      "sources": []
+    },
+    {
+      "id": "gaza-levant",
+      "name": "Gaza & Levant",
+      "region": "Middle East",
+      "lat": 31.5,
+      "lng": 34.47,
+      "keywords": ["Gaza", "Palestine", "Palestinian", "Israel", "Israeli", "Hamas"],
+      "sideA": { "primary": null, "backers": [] },
+      "sideB": { "primary": null, "backers": [] },
+      "background": null,
+      "currentStatus": null,
+      "recordStatus": "needs_review",
+      "sources": []
+    },
+    {
+      "id": "sudan",
+      "name": "Sudan",
+      "region": "Northeast Africa",
+      "lat": 12.86,
+      "lng": 30.22,
+      "keywords": ["Sudan", "Sudanese", "Khartoum", "Darfur"],
+      "sideA": { "primary": null, "backers": [] },
+      "sideB": { "primary": null, "backers": [] },
+      "background": null,
+      "currentStatus": null,
+      "recordStatus": "needs_review",
+      "sources": []
+    },
+    {
+      "id": "myanmar",
+      "name": "Myanmar",
+      "region": "Southeast Asia",
+      "lat": 21.91,
+      "lng": 95.96,
+      "keywords": ["Myanmar", "Burmese", "Yangon", "Naypyidaw"],
+      "sideA": { "primary": null, "backers": [] },
+      "sideB": { "primary": null, "backers": [] },
+      "background": null,
+      "currentStatus": null,
+      "recordStatus": "needs_review",
+      "sources": []
+    },
+    {
+      "id": "central-sahel",
+      "name": "Central Sahel",
+      "region": "West Africa",
+      "lat": 14.5,
+      "lng": 1.25,
+      "keywords": ["Sahel", "Mali", "Niger", "Burkina Faso", "Jihadist", "insurgency"],
+      "sideA": { "primary": null, "backers": [] },
+      "sideB": { "primary": null, "backers": [] },
+      "background": null,
+      "currentStatus": null,
+      "recordStatus": "needs_review",
+      "sources": []
+    },
+    {
+      "id": "eastern-drc",
+      "name": "Eastern DRC / Great Lakes",
+      "region": "Central Africa",
+      "lat": -1.66,
+      "lng": 29.22,
+      "keywords": ["DRC", "Congo", "Congolese", "Goma", "M23", "Kivu"],
+      "sideA": { "primary": null, "backers": [] },
+      "sideB": { "primary": null, "backers": [] },
+      "background": null,
+      "currentStatus": null,
+      "recordStatus": "needs_review",
+      "sources": []
+    }
+  ]
+}
