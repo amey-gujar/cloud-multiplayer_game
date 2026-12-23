@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: warstatus
-    runtime: python
-    plan: free
-    buildCommand: python -m py_compile web/server.py
-    startCommand: python web/server.py
-    healthCheckPath: /health
